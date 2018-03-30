@@ -21,7 +21,7 @@ Note: Navbar appears on all pages. Other components are rendered inside of eithe
 ## LoginPage
 + LoginPage
   + LoginDetail
-  + RecentSessionContainer + RecentSession
+  + RecentSessionContainer + RecentSession (save on localStorage?)
   + SignUpFormContainer + SignUpForm
   + route: '/'
 
