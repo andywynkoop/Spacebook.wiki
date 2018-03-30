@@ -34,7 +34,7 @@ Thotspot, heavily inspired by the popular website, facebook, is a social  media 
 + Posts and comments display their number of likes, as well as limited information about which users liked them
 
 #### Future Features
-+ Notifications (Tommy Pickles commented on your wall)
++ Notifications
 + Comments on a comment
 + Search
 + Pictures/albums
