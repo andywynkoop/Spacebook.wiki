@@ -1,8 +1,5 @@
 Facebook Component Hierarchy with Wireframes
 =================
-
-# Dear Aaron - If you're reading this, I have wireframes finished but I haven't figured out how to add them to this page yet
-
 ## Component Hierarchy
 + Root
   + App
@@ -41,6 +38,8 @@ If user is logged in, the index page will show the MainPage (news feed) instead.
       + PostButtonsContainer + PostButtons
       + PostActivityContainer + PostActivity
 
+![Alt](images/NewsFeedImage.png).
+
 ## ProfilePage
 +ProfilePage
   + CoverPhoto
@@ -55,5 +54,8 @@ If user is logged in, the index page will show the MainPage (news feed) instead.
   + ProfileBio
   + Photos (NYI)
   + Friends
+
+![Alt](images/ProfileImage1.png).
+![Alt](images/ProfileImage2.png).
 
 Note: Page will render the some of the same components as MainPage, but will only fetch data for the current page's user
