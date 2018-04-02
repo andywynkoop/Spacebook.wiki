@@ -30,7 +30,7 @@ Routes
   + POST `/api/chats/:userId` - create a chat between current_user and target user
   + GET `/api/chats/:id/messages` - get all messages for a chat
   + POST `/api/chats/:id/messages` - send a new message!
-  + `No delete route` - messages are forever! Say nice things to each other
+  + `No delete route` - messages are permanent so say nice things to each other
 
 ### Frontend Routes
   + `/` - login/Mainpage - handles new user sign up when logged out, renders news feed /MainPage when logged in
