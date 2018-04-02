@@ -1,6 +1,8 @@
 Facebook Component Hierarchy with Wireframes
 =================
 
+# Aaron - if you're reading this, I have wireframes but I haven't figured out how to add them to this page yet
+
 ## Component Hierarchy
 + Root
   + App
