@@ -7,6 +7,9 @@ Thoughtspot, heavily inspired by the popular website, facebook, is a social medi
 
 [Component Hierarchy](https://github.com/andywynkoop/myface/wiki/Component-Hierarchy-with-Wireframes)
 
+[Sample State](https://github.com/andywynkoop/myface/wiki/Sample-State)
+
 [Routes](https://github.com/andywynkoop/myface/wiki/Routes)
 
-[Sample State](https://github.com/andywynkoop/myface/wiki/Sample-State)
+[Schema](https://github.com/andywynkoop/myface/wiki/Schema)
+
