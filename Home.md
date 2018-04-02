@@ -11,5 +11,5 @@ Thoughtspot, heavily inspired by the popular website, facebook, is a social medi
 
 [Routes](https://github.com/andywynkoop/myface/wiki/Routes)
 
-[Schema](https://github.com/andywynkoop/myface/wiki/Schema)
+[Schema](https://github.com/andywynkoop/myface/wiki/Database-Schema)
 
