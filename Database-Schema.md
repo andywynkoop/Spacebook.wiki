@@ -2,9 +2,9 @@
 
 #### Users
 
-| column name | data type | details
-|--------------------------------
-|id | integer | not null, primary key
+| column name | data type | details |
+|-------------|-----------|---------|
+|id | integer | not null, primary key|
 |user_url | string | not null, indexed
 |firstname| string | not null
 |lastname| string| not null
@@ -26,8 +26,8 @@
 
 #### Posts
 
-| column name | data type | details
-|-----------------------------------
+| column name | data type | details |
+|-------------|-----------|---------|
 |id | integer | not null, primary key
 |body |string | not null
 |photo_ids| integer| array: true, default: []
@@ -39,8 +39,8 @@
 
 #### Comments
 
-|column name |data type| details
-|----------------
+|column name |data type| details|
+|------------|---------|--------|
 |id |integer| not null, primary key
 |user_id |integer |not null, indexed, foreign key
 |post_id |integer |not null, indexed, foreign key
@@ -54,8 +54,8 @@
 
 #### Photos
 
-|column name |data type| details
-|----------------
+|column name |data type| details|
+|------------|---------|--------|
 |id |integer| not null, primary key
 |owner_id |integer |not null, indexed, foreign key
 |url |string |not null, unique: true
@@ -69,16 +69,16 @@
 
 #### Chats
 
-| column name | data type | details
-|-----------------------------------
+| column name | data type | details |
+|-------------|-----------|---------|
 |id | integer | not null, primary key
 |created_at |datetime |not null
 |updated_at |datetime |not null
 
 #### Messages
 
-|column name |data type| details
-|----------------
+|column name |data type| details |
+|------------|---------|---------|
 |id |integer| not null, primary key
 |sender_id |integer |not null, indexed, foreign key
 |chat_id |integer |not null, indexed, foreign key
