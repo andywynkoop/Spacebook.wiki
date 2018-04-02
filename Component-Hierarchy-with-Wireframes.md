@@ -29,6 +29,9 @@ Note: Navbar appears on all pages. Other components are rendered inside of eithe
 
 If user is logged in, the index page will show the MainPage (news feed) instead.
 
+![Alt](images/LoginPageImage.png).
+
+
 ## MainPage
 + MainPage
   + NewPostFormContainer + NewPostForm
