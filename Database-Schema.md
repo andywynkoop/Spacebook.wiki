@@ -12,8 +12,6 @@
 |bio| text| optional
 |profile_img_id | integer | optional
 |cover_photo_id | integer | optional
-|friend_ids | integer| array: true, default:[]
-|chat_ids | integer | array: true, default: []
 |password_digest | string | not null
 |session_token | string | not null, indexed, unique
 |created_at | datetime | not null
@@ -24,18 +22,37 @@
 
 `note: I think that user url should be set automatically, it is the only unique attribute (as far as I'm aware) on the user model - used for profile url.`
 
+#### Friends
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| requesting_user_id | integer | not null, foreign key |
+| requested_user_id | integer | not null, foreign key |
+| approved | boolean | not null, default: false 
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
 #### Posts
 
 | column name | data type | details |
 |-------------|-----------|---------|
 |id | integer | not null, primary key
 |body |string | not null
-|photo_ids| integer| array: true, default: []
 |author_id |integer |not null, indexed, foreign key
 |created_at |datetime |not null
 |updated_at |datetime |not null
 
 * `index on author_id`
+
+#### PhotoAttachment
+
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| post_id | integer | not null |
+| photo_id | integer | not null |
+| created_at | datetime | not null
+| updated_at | datetime | not null
 
 #### Comments
 
@@ -67,7 +84,7 @@
 
 `possible additions: tag_ids(users), comments, likes`
 
-#### Chats
+#### Chats (Possible Future Feature)
 
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -75,7 +92,7 @@
 |created_at |datetime |not null
 |updated_at |datetime |not null
 
-#### Messages
+#### Messages (Possible Future Feature)
 
 |column name |data type| details |
 |------------|---------|---------|
