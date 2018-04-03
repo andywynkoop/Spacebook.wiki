@@ -20,7 +20,7 @@
 * `index on user_url, unique: true`
 * `index on session_token, unique: true`
 
-`note: I think that user url should be set automatically, it is the only unique attribute (as far as I'm aware) on the user model - used for profile url.`
+`note: For demonstration purposes, only email and password are required. Fields for first name and last name will be provided as optional fields on sign up, but if they aren't filled in a random name will be generated for them using faker`
 
 #### Friends
 | column name | data type | details |
