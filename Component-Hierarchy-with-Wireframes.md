@@ -51,9 +51,9 @@ If user is logged in, the index page will show the MainPage (news feed) instead.
       + PostContent
       + PostButtonsContainer + PostButtons
       + PostActivityContainer + PostActivity
-  + ProfileBio
+  + ProfileBio - I think profile bio will receive descriptive properties as props - fetched with the user request
   + Photos (NYI)
-  + Friends
+  + FriendsContainer + Friends
 
 ![Alt](images/ProfileImage1.png).
 ![Alt](images/ProfileImage2.png).
