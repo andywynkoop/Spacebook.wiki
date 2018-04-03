@@ -32,8 +32,7 @@ Thotspot, heavily inspired by the popular website, facebook, is a social  media 
 ### 6. Likes (0.5 day)
 + Users can like posts or comments
 + Posts and comments display their number of likes, as well as limited information about which users liked them
-
-#### Future Features
+### TBD
 + Notifications
 + Comments on a comment
 + Search
