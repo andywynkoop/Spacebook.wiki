@@ -57,27 +57,6 @@
         lastname: "Wayne",
         profileImgId: 44
       }
-    },
-    chats: {
-      432: {
-        id: 432,
-        userIds: [1, 2],
-        messages: {
-          5432: {
-            id: 5432,
-            senderId: 2,
-            body: "Hello!",
-            creationDate: 1522654974944
-          },
-          1201: {
-            id: 1201,
-            senderId: 1,
-            body: "Hey there",
-            creeationDate: 1522654975432
-          }
-        }
-        open: true
-      }
     }
   },
   ui: {
@@ -97,7 +76,6 @@
       profileImgId: 152,
       coverPhotoUrl: 222,
       friend_ids: [2, 3, 4, 5],
-      chat_ids: []
     }
   }
 }
