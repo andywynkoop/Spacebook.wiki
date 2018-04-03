@@ -13,16 +13,16 @@ Thoughttspot, heavily inspired by the popular website, facebook, is a social  me
 ### 3. Production README
 + The app has a README that describes it's features and how to navigate the app.
 
-### 1. Profiles (1 days)
+### 4. Profiles (1 days)
 + Users can view their cover and profile photos
 + Users can view a chronologically-ordered list of their posts and posts that their friends have posted on their wall.
 
 
-### 2. Friending (0.5 day)
+### 5. Friending (0.5 day)
 + Users can request a friendship with another user. Upon approval by the requested user, the two are connected as friends.
 + Activities such as wall-posting, and optionally, messaging, are restricted to friends-only.
 
-### 3. Comments/posting on each others’ walls (2.5 days)
+### 6. Comments/posting on each others’ walls (2.5 days)
 + Users can post on their own wall.
 + Users can post on the walls of their friends.
 + Users can comment on their posts or their friends' posts
@@ -31,7 +31,7 @@ Thoughttspot, heavily inspired by the popular website, facebook, is a social  me
 + Users can delete their friends' comments on their posts
 + Users can delete their friends' posts on their wall
 
-### 4. News Feed (1 day)
+### 7. News Feed (1 day)
 + When logged in, users see a home page populated by a chronologically ordered list of posts by all people in their network (including themselves).
 + When on the homepage and logged in, the newsfeed is live-updated to reflect changes
 
