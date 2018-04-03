@@ -6,8 +6,8 @@
 |-------------|-----------|---------|
 |id | integer | not null, primary key|
 |user_url | string | not null, indexed
-|firstname| string | not null
-|lastname| string| not null
+|firstname| string | optional
+|lastname| string| optional
 |email |string | not null, indexed, unique
 |bio| text| optional
 |profile_img_id | integer | optional
