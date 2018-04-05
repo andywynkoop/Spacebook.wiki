@@ -9,6 +9,8 @@
 |firstname| string | optional
 |lastname| string| optional
 |email |string | not null, indexed, unique
+|birthday| datetime| optional
+|sex| string| optional
 |bio| text| optional
 |profile_img_id | integer | optional
 |cover_photo_id | integer | optional
