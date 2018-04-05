@@ -2,7 +2,7 @@ Facebook MVP List
 =================
 Thoughttspot, heavily inspired by the popular website, facebook, is a social  media application that allows users to build a network, share posts, maintain personal profiles, and view and comment on each others' posts and profiles. It also supports live chat between users.
 
-### 1. Auth (1 day)
+### 1. Auth (2 days)
 + Users can sign up, log in, or log out
 + The app has a demo login button so prospective users can tour the site
 + Users must be logged in to make any changes to the site (such as posting or commenting)
