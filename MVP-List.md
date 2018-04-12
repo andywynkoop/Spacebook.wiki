@@ -18,7 +18,7 @@ Thoughttspot, heavily inspired by the popular website, facebook, is a social  me
 + Users can view a chronologically-ordered list of their posts and posts that their friends have posted on their wall.
 
 
-### 5. Friending (0.5 day)
+### 5. Friending (2 days)
 + Users can request a friendship with another user. Upon approval by the requested user, the two are connected as friends.
 + Activities such as wall-posting, and optionally, messaging, are restricted to friends-only.
 
