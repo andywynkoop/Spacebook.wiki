@@ -1,7 +1,7 @@
-## Welcome to the **thoughtSpot** wiki!
-[Live Site](http://thoughtspot.herokuapp.com/#/)
+## Welcome to the **Spacebook** wiki!
+[Live Site](http://space--book.herokuapp.com/#/)
 
-Thoughtspot, heavily inspired by the popular website, facebook, is a social media application that allows users to build a network, share posts, maintain personal profiles, and view and comment on each others' posts and profiles. It also supports live chat between users.
+Spacebook, heavily inspired by the popular website, facebook, is a social media application that allows users to build a network, share posts, maintain personal profiles, and view and comment on each others' posts and profiles. 
 
 ### Design Documents
 [MVP List](https://github.com/andywynkoop/myface/wiki/MVP-List)
