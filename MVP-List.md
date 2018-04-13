@@ -1,6 +1,6 @@
 Facebook MVP List
 =================
-Thoughttspot, heavily inspired by the popular website, facebook, is a social  media application that allows users to build a network, share posts, maintain personal profiles, and view and comment on each others' posts and profiles. 
+Spacebook, heavily inspired by the popular website, facebook, is a social  media application that allows users to build a network, share posts, maintain personal profiles, and view and comment on each others' posts and profiles. 
 
 ### 1. Auth (2 days)
 + Users can sign up, log in, or log out
